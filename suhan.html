@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suhan Patil | Graphic Designer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #3b0a0a 0%, #120404 55%, #000000 100%);
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 20;
+      padding: 16px 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent);
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: rgba(245, 222, 179, 0.9);
+    }
+
+    nav a {
+      margin-left: 26px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: rgba(245, 245, 245, 0.8);
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #d4af37;
+      transition: width 0.25s ease;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* vertical name on right */
+    .side-name {
+      position: fixed;
+      right: 26px;
+      top: 50%;
+      transform: translateY(-50%);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      letter-spacing: 0.35em;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+      z-index: 5;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      min-height: 100vh;
+      padding: 120px 24px 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-inner {
+      width: 100%;
+      max-width: 1150px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-left {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .hero-tag-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      transform: rotate(180deg);
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(247, 230, 160, 0.9);
+    }
+
+    .hero-main {
+      padding: 22px 26px;
+      border-radius: 20px;
+      background: radial-gradient(circle at top, rgba(0, 0, 0, 0.7), rgba(34, 8, 8, 0.9));
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-kicker {
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 16px;
+    }
+
+    .hero-main h1 {
+      font-size: 32px;
+      line-height: 1.2;
+      color: #f4e0a8;
+      margin-bottom: 14px;
+    }
+
+    .hero-main h1 span {
+      color: #ffd349;
+    }
+
+    .hero-main p {
+      font-size: 14px;
+      opacity: 0.9;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      padding: 11px 24px;
+      border-radius: 999px;
+      background: #f1c248;
+      color: #251106;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .btn-outline {
+      padding: 11px 24px;
+      border-radius: 999px;
+      border: 1px solid #f1c248;
+      background: transparent;
+      color: #f5f5f5;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .hero-contact-row {
+      margin-top: 14px;
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      opacity: 0.9;
+    }
+
+    .hero-contact-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-contact-row span::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #f1c248;
+    }
+
+    .hero-right {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card {
+      width: 100%;
+      max-width: 340px;
+      padding: 22px 20px 20px;
+      border-radius: 22px;
+      background: radial-gradient(circle at top, #111111, #020202);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-card-title {
+      font-size: 13px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: rgba(250, 233, 178, 0.9);
+      margin-bottom: 10px;
+    }
+
+    .hero-card h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      font-size: 13px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    .hero-card ul li::before {
+      content: "• ";
+      color: #f1c248;
+    }
+
+    /* ---------- Section Title ---------- */
+    .section-title {
+      font-size: 30px;
+      text-align: center;
+      margin-top: 10px;
+      color: #d4af37;
+      font-weight: 600;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      margin-top: 4px;
+      font-size: 14px;
+      opacity: 0.75;
+    }
+
+    /* ---------- Portfolio ---------- */
+    .portfolio-section {
+      padding: 40px 40px 20px;
+    }
+
+    .group-title {
+      font-size: 20px;
+      color: #f7e6a0;
+      margin: 24px 0 8px;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+    }
+
+    .portfolio-card {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+      border-color: #d4af37;
+    }
+
+    .portfolio-thumb {
+      width: 100%;
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .portfolio-content {
+      padding: 14px 16px 16px;
+      font-size: 13px;
+    }
+
+    .portfolio-title {
+      font-size: 17px;
+      font-weight: 600;
+      color: #d4af37;
+      margin-bottom: 4px;
+    }
+
+    .portfolio-desc {
+      font-size: 13px;
+      opacity: 0.9;
+    }
+
+    .portfolio-meta {
+      font-size: 12px;
+      opacity: 0.7;
+      margin-top: 4px;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact-section {
+      padding: 40px 20px 60px;
+      text-align: center;
+    }
+
+    .contact-details {
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 10px 24px;
+      font-size: 12px;
+      background: #000000;
+      color: #aaaaaa;
+    }
+
+    /* ---------- Modal for fullscreen image ---------- */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.92);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      font-size: 40px;
+      color: #ffffff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      header {
+        padding: 14px 18px;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      nav a {
+        margin-left: 12px;
+        font-size: 11px;
+      }
+
+      .hero {
+        padding-top: 130px;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-left {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-tag-vertical {
+        writing-mode: horizontal-tb;
+        transform: none;
+        margin-bottom: 12px;
+      }
+
+      .side-name {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- fixed vertical name -->
+  <div class="side-name">SUHAN PATIL</div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="brand-tag">Branding • Menus • Marketing Design</div>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag-vertical">Branding • Menus • Marketing Design</div>
+
+        <div class="hero-main">
+          <div class="hero-kicker">Suhan Patil · Graphic Designer</div>
+          <h1>
+            Crafting <span>Premium</span><br />
+            Visual Identities for<br />
+            Modern Businesses.
+          </h1>
+          <p>
+            I help restaurants, gyms and brands stand out with logos, menus, flex boards
+            and marketing creatives focused on strong, premium maroon &amp; gold visuals.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#work" class="btn-primary">View My Work</a>
+            <a href="tel:8088431635" class="btn-outline">Call: 8088431635</a>
+          </div>
+
+          <div class="hero-contact-row">
+            <span>WhatsApp / Call: 8088431635</span>
+            <span>Email: patilsuhan95@gmail.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-title">Focused Areas</div>
+          <h3>Design for Food, Fitness &amp; Business Brands.</h3>
+          <ul>
+            <li>Restaurant logos, brand marks &amp; menu systems</li>
+            <li>Food &amp; gym promotional posters and flex boards</li>
+            <li>Business cards, brand identity and corporate flyers</li>
+            <li>Maroon &amp; gold premium focused design style</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="work">
+    <h2 class="section-title">Selected Work</h2>
+    <p class="section-subtitle">Click any design to view full size.</p>
+
+    <div class="portfolio-section">
+
+      <!-- Restaurant Menus -->
+      <h3 class="group-title">Restaurant Menu Design</h3>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/shadans-menu-cover.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Shadan’s Biryani – Table Menu Cover</div>
+            <div class="portfolio-desc">
+              Premium maroon cover with framed food photos and brand elements for dine-in table menus.
+            </div>
+            <div class="portfolio-meta">Menu • Table Design</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/shadans-menu-inner.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Shadan’s Biryani – Menu Layout</div>
+            <div class="portfolio-desc">
+              Detailed veg &amp; non-veg sections, clearly organized for quick ordering and print-ready flex output.
+            </div>
+            <div class="portfolio-meta">Menu • Full Layout</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/hunger-station-banner.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Hunger Station – Food Banner</div>
+            <div class="portfolio-desc">
+              Hero visual with biryani pot and side dishes promoting the Hunger Station brand.
+            </div>
+            <div class="portfolio-meta">Food Banner • Restaurant</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Restaurant Logos & Offers -->
+      <h3 class="group-title">Restaurant Logos & Offers</h3>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/hunger-station-logo.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Hunger Station Logo</div>
+            <div class="portfolio-desc">
+              Gold and maroon logo combining chef hat, cutlery, mustache and ribbon badge.
+            </div>
+            <div class="portfolio-meta">Branding • Restaurant Logo</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/shadans-offer-poster.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Shadan’s Biryani – Offer Poster</div>
+            <div class="portfolio-desc">
+              Green &amp; gold promotional layout highlighting combo offers with appetizing biryani imagery.
+            </div>
+            <div class="portfolio-meta">Offer Poster • Food Brand</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/suraj-fast-food.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Suraj Fast Food – Poster</div>
+            <div class="portfolio-desc">
+              Fast-food poster with noodles hero shot and supporting dish thumbnails for promotions.
+            </div>
+            <div class="portfolio-meta">Flex • Fast Food</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Gym & Fitness Designs -->
+      <h3 class="group-title">Gym & Fitness Design</h3>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/muscle-fitness-poster.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Muscle Fitness – Gym Poster</div>
+            <div class="portfolio-desc">
+              High-energy gym flex with pricing plans, QR codes and bold athlete imagery.
+            </div>
+            <div class="portfolio-meta">Gym • Promotional Flex</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/muscle-fitness-logo.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Muscle Fitness Logo</div>
+            <div class="portfolio-desc">
+              Winged bodybuilder mark in black &amp; white for strong unisex gym branding.
+            </div>
+            <div class="portfolio-meta">Logo • Fitness Brand</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Corporate & Business Design -->
+      <h3 class="group-title">Business & Corporate Design</h3>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/jixece-flyer.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">JIXECE EdTech – Corporate Flyer</div>
+            <div class="portfolio-desc">
+              Blue corporate flyer explaining the platform, mission and value for institutions and teachers.
+            </div>
+            <div class="portfolio-meta">Corporate Flyer • EdTech</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/ratnamala-logo.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Ratnamala Trade Links Logo</div>
+            <div class="portfolio-desc">
+              Gold globe-inspired monogram logo designed for an international trade company.
+            </div>
+            <div class="portfolio-meta">Logo • Corporate Brand</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/ajanta-hotel-poster.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">Ajanta Hotel – Poster</div>
+            <div class="portfolio-desc">
+              Clean yellow hotel poster showing lodging, boarding and restaurant details with food thumbnails.
+            </div>
+            <div class="portfolio-meta">Poster • Hospitality</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Design Studio Branding -->
+      <h3 class="group-title">Design Studio Identity</h3>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/vector-logo.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">The Vector – Logo Symbol</div>
+            <div class="portfolio-desc">
+              Gold V-wings emblem on dark texture, used as the main icon for The Vector studio.
+            </div>
+            <div class="portfolio-meta">Logo • Studio Mark</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="background-image:url('images/vector-business-card.jpg');"></div>
+          <div class="portfolio-content">
+            <div class="portfolio-title">The Vector – Business Card</div>
+            <div class="portfolio-desc">
+              Black and gold business card featuring studio logo, contact info and service list.
+            </div>
+            <div class="portfolio-meta">Business Card • Identity</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-subtitle">Available for restaurant, gym and corporate design projects.</p>
+
+    <div class="contact-details">
+      <div>📞 8088431635</div>
+      <div>✉ patilsuhan95@gmail.com</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Suhan Patil — Graphic Designer. All Rights Reserved.
+  </footer>
+
+  <!-- MODAL FOR FULL IMAGE -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+  <!-- SCRIPT: open modal when clicking any thumbnail -->
+  <script>
+    const thumbs = document.querySelectorAll('.portfolio-thumb');
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImg');
+    const closeBtn = document.querySelector('.close');
+
+    thumbs.forEach(thumb => {
+      thumb.addEventListener('click', () => {
+        const bg = thumb.style.backgroundImage; // url("images/xxx.jpg")
+        const src = bg.slice(5, -2);           // remove url("  ")
+        modalImg.src = src;
+        modal.style.display = 'flex';
+      });
+    });
+
+    closeBtn.onclick = () => {
+      modal.style.display = 'none';
+    };
+
+    window.onclick = e => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    };
+  </script>
+
+</body>
+</html>
